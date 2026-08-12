@@ -34,5 +34,4 @@ Local environment files are excluded from Git. Never commit API tokens or servic
 
 This is a public portfolio concept and personal experiment. It is not an official Pilgrim Coffee Co. product.
 
-Copyright © Micah Masuka. All rights reserved. No permission is granted to resell, deploy commercially, or present this project as your own. Pilgrim Coffee Co. names, trademarks, and brand assets remain the property of their respective owners.
-
+The original website code and implementation are copyright © Micah Masuka. Images, logos, names, trademarks, written content, and other supplied or third-party assets—including Pilgrim Coffee Co. brand materials—remain the property of their respective owners. All rights reserved. Public access is provided for portfolio viewing and learning; it does not grant permission to resell, commercially deploy, redistribute, or present the work as your own.
